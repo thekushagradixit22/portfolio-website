@@ -6,9 +6,9 @@
 // ---------------------------------------------------------------------------
 
 export const profile = {
-  name: "Alex Chen",
+  name: "Kushagra Dixit",
   role: "Software Engineer",
-  logoInitials: "AC",
+  logoInitials: "KD",
 };
 
 export const nav = [
@@ -23,7 +23,7 @@ export const hero = {
   headline:
     "Computer Science & Engineering Candidate | Algorithmic Problem Solver | Full-Stack Developer",
   subheadline:
-    "Specializing in distributed systems, competitive programming (C++/Python), and intelligent machine learning architectures.",
+    "Specializing in full-stack web development, applied machine learning, and competitive programming (C++/Python) — with 400+ DSA problems solved.",
   primaryCta: { label: "View My Work", href: "#projects" },
   secondaryCta: { label: "Contact Me", href: "#contact" },
 };
@@ -32,14 +32,14 @@ export const about = {
   eyebrow: "// 01_about",
   heading: "About Me",
   paragraphs: [
-    "I'm a Computer Science & Engineering student who treats performance as a feature, not an afterthought. My work centers on backend architecture and algorithmic efficiency — finding the difference between a solution that passes and one that scales, and closing that gap through rigorous complexity analysis rather than trial and error.",
-    "That mindset was forged in competitive programming, where every accepted submission is measured against the clock and the compiler. I've spent hundreds of hours eliminating Time Limit Exceeded bottlenecks, restructuring data flows, and reasoning precisely about time and space complexity under constraint — discipline I now carry into production systems.",
-    "I'm equally drawn to the layers beneath the application: operating systems, computer architecture, and the coordination problems that emerge once a system stops running on a single machine. Building distributed mutual exclusion protocols taught me to think in terms of correctness guarantees, not just working code — a standard I hold myself to on every project I ship.",
+    "I'm a Computer Science & Engineering undergraduate at Madan Mohan Malaviya University of Technology, Gorakhpur (Class of 2027, CGPA 8.41/10.0), who treats performance as a feature, not an afterthought. That habit is backed by numbers: I've solved 400+ Data Structures & Algorithms problems across LeetCode, CodeChef, and HackerRank, closing the gap between a solution that passes and one that scales.",
+    "I got hands-on exposure to large-scale IT systems during a training stint at the Ordnance Clothing Factory, Shahjahanpur, in the defense manufacturing sector — analyzing workflow automation and helping optimize how data moves through a structured, high-stakes operation.",
+    "Day to day, I build end-to-end: full-stack web apps like a real-time weather platform on React, and applied ML systems like a customer churn predictor built with Scikit-Learn. I'm currently deepening my interest in AI/ML, cybersecurity, and NLP, grounded in coursework spanning DBMS, Operating Systems, Computer Networks, and Optimization Techniques.",
   ],
   stats: [
-    { label: "Focus", value: "Backend Architecture" },
-    { label: "Core Strength", value: "Algorithmic Efficiency" },
-    { label: "Currently Exploring", value: "Distributed Systems" },
+    { label: "Focus", value: "Full-Stack & Applied ML" },
+    { label: "Core Strength", value: "400+ DSA Problems Solved" },
+    { label: "Currently Exploring", value: "AI/ML & Cybersecurity" },
   ],
 };
 
@@ -50,24 +50,34 @@ export const skills = {
     {
       title: "Languages",
       description: "Fluent, production-ready",
-      items: ["C++", "Python", "JavaScript"],
+      items: ["Python", "C++", "JavaScript"],
     },
     {
-      title: "Frameworks & Libraries",
+      title: "Frameworks & Tools",
       description: "Tools I build with",
-      items: ["React", "FastAPI", "yfinance"],
+      items: [
+        "React.js",
+        "Flask",
+        "Streamlit",
+        "Axios",
+        "Scikit-Learn",
+        "XGBoost",
+        "Git & GitHub",
+        "MySQL",
+        "Vercel",
+      ],
     },
     {
       title: "Core Competencies",
-      description: "Systems-level depth",
+      description: "Coursework & focus areas",
       items: [
-        "Distributed Systems",
-        "Mutual Exclusion Protocols",
-        "Lamport's Algorithm",
-        "Ricart–Agrawala Algorithm",
-        "Machine Learning (Random Forest)",
+        "Data Structures & Algorithms",
+        "Database Management Systems",
         "Operating Systems",
-        "Computer Organization & Architecture (COA)",
+        "Computer Networks",
+        "Machine Learning",
+        "Web Development",
+        "Optimization Techniques",
       ],
     },
   ],
@@ -88,21 +98,21 @@ export const projects = {
     },
     {
       index: "02",
-      title: "Distributed System Algorithm Simulators",
+      title: "React-Based Weather Forecast App",
       description:
-        "Programmed simulations of complex token and non-token based mutual exclusion algorithms, including Lamport's and Ricart–Agrawala.",
-      tech: ["C++", "Python"],
-      githubUrl: "https://github.com/your-username/distributed-mutex-simulators", // TODO: replace with your repo URL
-      liveUrl: null,
+        "A responsive weather forecast web app with real-time data integration via REST APIs, letting users search and view live conditions across multiple cities.",
+      tech: ["React", "JavaScript", "OpenWeather API", "Axios", "Vercel"],
+      githubUrl: "https://github.com/thekushagradixit22", // TODO: point at the exact repo for this project
+      liveUrl: "https://weather-murex-seven-61.vercel.app/",
     },
     {
       index: "03",
-      title: "Competitive Programming & Optimization Tracker",
+      title: "Customer Churn Prediction System",
       description:
-        "A repository of highly optimized algorithmic solutions focusing on time and space complexity reductions for advanced data structure challenges.",
-      tech: ["C++", "Python", "Data Structures & Algorithms"],
-      githubUrl: "https://github.com/your-username/cp-optimization-tracker", // TODO: replace with your repo URL
-      liveUrl: null,
+        "An end-to-end machine learning pipeline built with Python and Scikit-Learn to predict customer churn with ~80% accuracy, including feature engineering and full model evaluation (precision, recall, F1-score).",
+      tech: ["Python", "Pandas", "Scikit-Learn", "Random Forest", "Streamlit"],
+      githubUrl: "https://github.com/thekushagradixit22", // TODO: point at the exact repo for this project
+      liveUrl: "https://customer-churn-prediction-xryz2xomegzqptx2hmtgv8.streamlit.app/",
     },
   ],
 };
@@ -111,12 +121,11 @@ export const contact = {
   eyebrow: "// 04_contact",
   heading: "Let's Build Something Reliable",
   description:
-    "Open to full-time roles, internships, and collaborations in backend, distributed systems, or applied ML. The fastest way to reach me is the form below.",
-  // Replace with your real handles / profile URLs
+    "Open to full-time roles, internships, and collaborations in full-stack development or applied ML. The fastest way to reach me is the form below.",
   socials: [
-    { label: "GitHub", href: "https://github.com/your-username" },
-    { label: "LinkedIn", href: "https://linkedin.com/in/your-username" },
-    { label: "LeetCode", href: "https://leetcode.com/your-username" },
+    { label: "GitHub", href: "https://github.com/thekushagradixit22" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/dixit-kushagra/" },
+    { label: "LeetCode", href: "https://leetcode.com/your-username" }, // TODO: add your real LeetCode profile URL — wasn't listed on the resume
   ],
-  email: "your.email@example.com",
+  email: "dixitkushagra2217@gmail.com",
 };
